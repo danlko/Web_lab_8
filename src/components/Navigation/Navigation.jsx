@@ -1,14 +1,14 @@
-import { NavLink } from 'react-router-dom'; 
+import { NavLink } from "react-router-dom";
 
 function Navigation() {
   return (
     <ul className="navbar-nav gap-4">
       <li className="nav-item">
-        <NavLink 
-          to="/" 
-          className={({ isActive }) => 
-            isActive 
-              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white" 
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive
+              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white"
               : "nav-link text-dark fw-semibold"
           }
         >
@@ -16,11 +16,11 @@ function Navigation() {
         </NavLink>
       </li>
       <li className="nav-item">
-        <NavLink 
+        <NavLink
           to="/catalog"
-          className={({ isActive }) => 
-            isActive 
-              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white" 
+          className={({ isActive }) =>
+            isActive
+              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white"
               : "nav-link text-dark fw-semibold"
           }
         >
@@ -28,11 +28,11 @@ function Navigation() {
         </NavLink>
       </li>
       <li className="nav-item">
-        <NavLink 
+        <NavLink
           to="/cart"
-          className={({ isActive }) => 
-            isActive 
-              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white" 
+          className={({ isActive }) =>
+            isActive
+              ? "nav-link active fw-semibold px-3 rounded-pill bg-dark text-white"
               : "nav-link text-dark fw-semibold"
           }
         >

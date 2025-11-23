@@ -16,10 +16,10 @@ function HeroBanner() {
         <div className="col-lg-6 text-center text-lg-start">
           <h1 className="fw-bold mb-3">New Balance 574</h1>
           <p className="text-muted mb-4">
-            Неймовірна класика від New Balance! Кросівки 574 поєднують стильний дизайн з комфортом і якістю. Ідеальні для щоденного носіння та активного способу життя.
+            An incredible classic from New Balance! The 574 trainers combine stylish design with comfort and quality. Perfect for everyday wear and an active lifestyle.
           </p>
           <p className="text-muted mb-4"> 
-            Зустрічай знижки до 30% на обрані моделі! Не пропусти шанс оновити свій гардероб стильними кросівками за вигідною ціною.
+            Discover discounts of up to 30% on selected models! Do not miss the opportunity to update your wardrobe with stylish trainers at an affordable price.
           </p>
           <p className="mb-4">
           </p>
